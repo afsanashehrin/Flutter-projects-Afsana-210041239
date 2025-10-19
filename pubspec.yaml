@@ -1,0 +1,42 @@
+name: supabase_website_afsana_210041239
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'  # Updated for null safety
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Core dependencies
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  supabase_flutter: ^2.1.1
+  go_router: ^12.1.3
+  shared_preferences: ^2.2.2
+  
+  # UI dependencies
+  flutter_svg: ^2.0.9
+  cupertino_icons: ^1.0.8
+  
+  # Image loading
+  cached_network_image: ^3.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # Code generation
+  build_runner: ^2.4.7
+  riverpod_generator: ^2.3.9
+  
+  # Linting
+  flutter_lints: ^5.0.0
+
+flutter:
+  assets:
+    - assets/images/
+  uses-material-design: true
